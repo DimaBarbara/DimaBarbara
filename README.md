@@ -1,4 +1,4 @@
-<img src="https://github.com/DimaBarbara/dimabarbara/blob/main/assets/HappyGif.gif" width="100%">
+<!-- <img src="https://github.com/DimaBarbara/dimabarbara/blob/main/assets/HappyGif.gif" width="100%">
 
 ## I'm a beginner developer exploring the world of coding! 💻🚀 Always learning and building cool stuff! 😃
 
@@ -21,4 +21,5 @@
 [![GitHub](https://img.shields.io/badge/GitHub-grey?style=for-the-badge&logo=GitHub&logoColor=f5f5f5)](https://github.com/DimaBarbara)
 [![Telegram](https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=f5f5f5)](https://t.me/dimabarbara)
 [![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=Gmail&logoColor=f5f5f5)](mailto:dmytrobarbara1s@gmail.com)
-[![Linkedin](https://img.shields.io/badge/Linkedin-darkblue?style=for-the-badge&)](https://www.linkedin.com/in/dmytro-barbara/)
+[![Linkedin](https://img.shields.io/badge/Linkedin-darkblue?style=for-the-badge&)](https://www.linkedin.com/in/dmytro-barbara/) -->
+![GitHub Metrics](./github-metrics.svg)
